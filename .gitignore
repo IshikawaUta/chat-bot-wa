@@ -1,0 +1,5 @@
+.env
+.wwebjs_auth
+.wwebjs_cache
+node_modules
+bot-wa.service
